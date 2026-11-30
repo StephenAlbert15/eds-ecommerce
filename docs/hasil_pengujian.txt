@@ -1,0 +1,43 @@
+HASIL PENGUJIAN SISTEM EDS  -  2026-12-01 06:40:58
+
+U1. Idempotensi ETL (etl.py dijalankan 2 kali)
+  [LULUS] etl.py putaran 1 sukses
+  [LULUS] etl.py putaran 2 sukses
+  [LULUS] staging.stg_pesanan tetap (310 -> 310)
+  [LULUS] staging.stg_ulasan tetap (195 -> 195)
+  [LULUS] staging.stg_tiket tetap (83 -> 83)
+  [LULUS] staging.stg_kebijakan_sla tetap (5 -> 5)
+  [LULUS] analytics.dim_kebijakan_sla tetap (5 -> 5)
+  [LULUS] analytics.pesanan tetap (301 -> 301)
+  [LULUS] analytics.ulasan tetap (186 -> 186)
+  [LULUS] analytics.tiket tetap (81 -> 81)
+
+U2. Skenario mikro-batch
+  [LULUS] paket uji dibuat
+  [LULUS] mikrobatch.py sukses
+  [LULUS] analytics.pesanan bertambah 3 (301 -> 304)
+  [LULUS] analytics.ulasan bertambah 2 (186 -> 188)
+  [LULUS] analytics.tiket bertambah 1 (81 -> 82)
+  [LULUS] folder incoming kosong
+  [LULUS] putaran kedua tanpa berkas baru
+  [LULUS] jumlah baris tidak berubah
+  [LULUS] log terakhir tercatat mikrobatch/sukses (mikrobatch/sukses)
+
+U3. Kualitas data (run 'awal' terakhir)
+  run_id = 9
+  dimensi       diperiksa   gagal   lolos %
+  kelengkapan        3431       4      99.9
+  keunikan            588       4      99.3
+  konsistensi        1412       8      99.4
+  validitas          2515       4      99.8
+  Baris ditolak per tabel:
+    pesanan 7
+    tiket   2
+    ulasan  9
+
+U4. Hak akses (RBAC): login sebagai metabase_ro
+  [LULUS] boleh membaca analytics.pesanan
+  [LULUS] dilarang membaca staging.stg_pesanan
+  [LULUS] dilarang menulis analytics.pesanan
+
+SEMUA PENGUJIAN LULUS

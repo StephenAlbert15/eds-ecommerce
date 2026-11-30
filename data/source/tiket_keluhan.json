@@ -1,0 +1,731 @@
+[
+  {
+    "ticket_id": "TKT-0001",
+    "order_id": "ORD-0011",
+    "kategori_keluhan": "Keterlambatan Pengiriman",
+    "status_tiket": "selesai",
+    "waktu_dibuat": "2026-06-13 09:32:00",
+    "waktu_respons": "2026-06-13 15:29:00",
+    "waktu_selesai": "2026-06-13 23:42:00"
+  },
+  {
+    "ticket_id": "TKT-0002",
+    "order_id": "ORD-0017",
+    "kategori_keluhan": "Keterlambatan Pengiriman",
+    "status_tiket": "selesai",
+    "waktu_dibuat": "2026-06-18 23:04:00",
+    "waktu_respons": "2026-06-19 01:39:00",
+    "waktu_selesai": "2026-06-19 14:20:00"
+  },
+  {
+    "ticket_id": "TKT-0003",
+    "order_id": "ORD-0021",
+    "kategori_keluhan": "Keterlambatan Pengiriman",
+    "status_tiket": "selesai",
+    "waktu_dibuat": "2026-06-21 12:47:00",
+    "waktu_respons": "2026-06-21 20:20:00",
+    "waktu_selesai": "2026-06-22 14:35:00"
+  },
+  {
+    "ticket_id": "TKT-0004",
+    "order_id": "ORD-0024",
+    "kategori_keluhan": "Keterlambatan Pengiriman",
+    "status_tiket": "selesai",
+    "waktu_dibuat": "2026-06-25 14:05:00",
+    "waktu_respons": "2026-06-26 03:17:00",
+    "waktu_selesai": "2026-06-27 13:19:00"
+  },
+  {
+    "ticket_id": "TKT-0005",
+    "order_id": "ORD-0031",
+    "kategori_keluhan": "Keterlambatan Pengiriman",
+    "status_tiket": "selesai",
+    "waktu_dibuat": "2026-06-27 11:51:00",
+    "waktu_respons": "2026-06-27 17:32:00",
+    "waktu_selesai": "2026-06-29 09:33:00"
+  },
+  {
+    "ticket_id": "TKT-0006",
+    "order_id": "ORD-0032",
+    "kategori_keluhan": "Keterlambatan Pengiriman",
+    "status_tiket": "selesai",
+    "waktu_dibuat": "2026-06-29 09:53:00",
+    "waktu_respons": "2026-06-29 14:34:00",
+    "waktu_selesai": "2026-06-29 23:57:00"
+  },
+  {
+    "ticket_id": "TKT-0007",
+    "order_id": "ORD-0037",
+    "kategori_keluhan": "Keterlambatan Pengiriman",
+    "status_tiket": "selesai",
+    "waktu_dibuat": "2026-07-01 10:47:00",
+    "waktu_respons": "2026-07-01 15:34:00",
+    "waktu_selesai": "2026-07-03 07:48:00"
+  },
+  {
+    "ticket_id": "TKT-0008",
+    "order_id": "ORD-0039",
+    "kategori_keluhan": "Keterlambatan Pengiriman",
+    "status_tiket": "selesai",
+    "waktu_dibuat": "2026-07-01 18:36:00",
+    "waktu_respons": "2026-07-02 00:08:00",
+    "waktu_selesai": "2026-07-04 15:16:00"
+  },
+  {
+    "ticket_id": "TKT-0009",
+    "order_id": "ORD-0047",
+    "kategori_keluhan": "Barang Rusak",
+    "status_tiket": "selesai",
+    "waktu_dibuat": "2026-07-03 13:37:59",
+    "waktu_respons": "2026-07-03 19:52:59",
+    "waktu_selesai": "2026-07-05 06:33:59"
+  },
+  {
+    "ticket_id": "TKT-0010",
+    "order_id": "ORD-0047",
+    "kategori_keluhan": "Pengembalian Dana",
+    "status_tiket": "selesai",
+    "waktu_dibuat": "2026-07-04 21:44:59",
+    "waktu_respons": "2026-07-04 22:51:59",
+    "waktu_selesai": "2026-07-06 12:05:59"
+  },
+  {
+    "ticket_id": "TKT-0011",
+    "order_id": "ORD-0052",
+    "kategori_keluhan": "Keterlambatan Pengiriman",
+    "status_tiket": "selesai",
+    "waktu_dibuat": "2026-07-09 18:31:00",
+    "waktu_respons": "2026-07-09 22:24:00",
+    "waktu_selesai": "2026-07-13 07:32:00"
+  },
+  {
+    "ticket_id": "TKT-0012",
+    "order_id": "ORD-0051",
+    "kategori_keluhan": "Pertanyaan Layanan",
+    "status_tiket": "selesai",
+    "waktu_dibuat": "2026-07-16 02:36:00",
+    "waktu_respons": "2026-07-16 08:56:00",
+    "waktu_selesai": "2026-07-17 17:14:00"
+  },
+  {
+    "ticket_id": "TKT-0013",
+    "order_id": "ORD-0059",
+    "kategori_keluhan": "Keterlambatan Pengiriman",
+    "status_tiket": "selesai",
+    "waktu_dibuat": "2026-07-18 10:44:00",
+    "waktu_respons": "2026-07-18 16:26:00",
+    "waktu_selesai": "2026-07-19 22:15:00"
+  },
+  {
+    "ticket_id": "TKT-0014",
+    "order_id": "ORD-0062",
+    "kategori_keluhan": "Keterlambatan Pengiriman",
+    "status_tiket": "selesai",
+    "waktu_dibuat": "2026-07-19 02:41:00",
+    "waktu_respons": "2026-07-19 13:44:00",
+    "waktu_selesai": "2026-07-19 20:36:00"
+  },
+  {
+    "ticket_id": "TKT-0015",
+    "order_id": "ORD-0063",
+    "kategori_keluhan": "Keterlambatan Pengiriman",
+    "status_tiket": "selesai",
+    "waktu_dibuat": "2026-07-19 08:18:00",
+    "waktu_respons": "2026-07-19 13:35:00",
+    "waktu_selesai": "2026-07-22 03:34:00"
+  },
+  {
+    "ticket_id": "TKT-0016",
+    "order_id": "ORD-0060",
+    "kategori_keluhan": "Keterlambatan Pengiriman",
+    "status_tiket": "selesai",
+    "waktu_dibuat": "2026-07-19 21:50:00",
+    "waktu_respons": "2026-07-20 02:32:00",
+    "waktu_selesai": "2026-07-21 09:55:00"
+  },
+  {
+    "ticket_id": "TKT-0017",
+    "order_id": "ORD-0065",
+    "kategori_keluhan": "Pengembalian Dana",
+    "status_tiket": "selesai",
+    "waktu_dibuat": "2026-07-24 01:39:30",
+    "waktu_respons": "2026-07-24 05:02:30",
+    "waktu_selesai": "2026-07-29 02:25:30"
+  },
+  {
+    "ticket_id": "TKT-0018",
+    "order_id": "ORD-0060",
+    "kategori_keluhan": "Pertanyaan Layanan",
+    "status_tiket": "selesai",
+    "waktu_dibuat": "2026-07-25 13:08:00",
+    "waktu_respons": "2026-07-26 04:14:00",
+    "waktu_selesai": "2026-07-28 04:25:00"
+  },
+  {
+    "ticket_id": "TKT-0019",
+    "order_id": "ORD-0071",
+    "kategori_keluhan": "Barang Rusak",
+    "status_tiket": "selesai",
+    "waktu_dibuat": "2026-07-29 14:23:29",
+    "waktu_respons": "2026-07-29 18:07:29",
+    "waktu_selesai": "2026-07-30 12:28:29"
+  },
+  {
+    "ticket_id": "TKT-0020",
+    "order_id": "ORD-0075",
+    "kategori_keluhan": "Pengembalian Dana",
+    "status_tiket": "selesai",
+    "waktu_dibuat": "2026-07-29 16:46:41",
+    "waktu_respons": "2026-07-29 22:13:41",
+    "waktu_selesai": "2026-08-01 01:52:41"
+  },
+  {
+    "ticket_id": "TKT-0021",
+    "order_id": "ORD-0079",
+    "kategori_keluhan": "Barang Rusak",
+    "status_tiket": "selesai",
+    "waktu_dibuat": "2026-08-01 17:06:12",
+    "waktu_respons": "2026-08-01 23:19:12",
+    "waktu_selesai": "2026-08-03 09:18:12"
+  },
+  {
+    "ticket_id": "TKT-0022",
+    "order_id": "ORD-0085",
+    "kategori_keluhan": "Barang Rusak",
+    "status_tiket": "selesai",
+    "waktu_dibuat": "2026-08-04 16:41:35",
+    "waktu_respons": "2026-08-04 20:10:35",
+    "waktu_selesai": "2026-08-05 12:08:35"
+  },
+  {
+    "ticket_id": "TKT-0023",
+    "order_id": "ORD-0086",
+    "kategori_keluhan": "Keterlambatan Pengiriman",
+    "status_tiket": "selesai",
+    "waktu_dibuat": "2026-08-05 09:55:00",
+    "waktu_respons": "2026-08-05 17:52:00",
+    "waktu_selesai": "2026-08-07 06:54:00"
+  },
+  {
+    "ticket_id": "TKT-0024",
+    "order_id": "ORD-0093",
+    "kategori_keluhan": "Pengembalian Dana",
+    "status_tiket": "selesai",
+    "waktu_dibuat": "2026-08-05 18:06:53",
+    "waktu_respons": "2026-08-05 19:38:53",
+    "waktu_selesai": "2026-08-08 06:21:53"
+  },
+  {
+    "ticket_id": "TKT-0025",
+    "order_id": "ORD-0094",
+    "kategori_keluhan": "Pengembalian Dana",
+    "status_tiket": "selesai",
+    "waktu_dibuat": "2026-08-07 13:25:25",
+    "waktu_respons": "2026-08-07 16:43:25",
+    "waktu_selesai": "2026-08-09 10:22:25"
+  },
+  {
+    "ticket_id": "TKT-0026",
+    "order_id": "ORD-0090",
+    "kategori_keluhan": "Barang Rusak",
+    "status_tiket": "selesai",
+    "waktu_dibuat": "2026-08-07 18:23:20",
+    "waktu_respons": "2026-08-07 20:16:20",
+    "waktu_selesai": "2026-08-08 08:24:20"
+  },
+  {
+    "ticket_id": "TKT-0027",
+    "order_id": "ORD-0094",
+    "kategori_keluhan": "Pertanyaan Layanan",
+    "status_tiket": "selesai",
+    "waktu_dibuat": "2026-08-09 10:21:25",
+    "waktu_respons": "2026-08-10 22:48:25",
+    "waktu_selesai": "2026-08-12 03:09:25"
+  },
+  {
+    "ticket_id": "TKT-0028",
+    "order_id": "ORD-0096",
+    "kategori_keluhan": "Keterlambatan Pengiriman",
+    "status_tiket": "selesai",
+    "waktu_dibuat": "2026-08-11 15:50:00",
+    "waktu_respons": "2026-08-11 19:23:00",
+    "waktu_selesai": "2026-08-13 13:34:00"
+  },
+  {
+    "ticket_id": "TKT-0029",
+    "order_id": "ORD-0096",
+    "kategori_keluhan": "Barang Tidak Sesuai",
+    "status_tiket": "selesai",
+    "waktu_dibuat": "2026-08-13 19:06:00",
+    "waktu_respons": "2026-08-14 09:04:00",
+    "waktu_selesai": "2026-08-15 12:46:00"
+  },
+  {
+    "ticket_id": "TKT-0030",
+    "order_id": "ORD-0098",
+    "kategori_keluhan": "Barang Rusak",
+    "status_tiket": "selesai",
+    "waktu_dibuat": "2026-08-13 19:29:24",
+    "waktu_respons": "2026-08-13 21:05:24",
+    "waktu_selesai": "2026-08-14 10:07:24"
+  },
+  {
+    "ticket_id": "TKT-0031",
+    "order_id": "ORD-0101",
+    "kategori_keluhan": "Pertanyaan Layanan",
+    "status_tiket": "selesai",
+    "waktu_dibuat": "2026-08-16 05:39:21",
+    "waktu_respons": "2026-08-16 18:09:21",
+    "waktu_selesai": "2026-08-21 20:40:21"
+  },
+  {
+    "ticket_id": "TKT-0032",
+    "order_id": "ORD-0106",
+    "kategori_keluhan": "Pertanyaan Layanan",
+    "status_tiket": "selesai",
+    "waktu_dibuat": "2026-08-19 04:05:32",
+    "waktu_respons": "2026-08-19 14:24:32",
+    "waktu_selesai": "2026-08-22 16:05:32"
+  },
+  {
+    "ticket_id": "TKT-0033",
+    "order_id": "ORD-0114",
+    "kategori_keluhan": "Barang Tidak Sesuai",
+    "status_tiket": "selesai",
+    "waktu_dibuat": "2026-08-19 22:47:15",
+    "waktu_respons": "2026-08-20 05:42:15",
+    "waktu_selesai": "2026-08-22 06:58:15"
+  },
+  {
+    "ticket_id": "TKT-0034",
+    "order_id": "ORD-0107",
+    "kategori_keluhan": "Pertanyaan Layanan",
+    "status_tiket": "selesai",
+    "waktu_dibuat": "2026-08-19 23:12:11",
+    "waktu_respons": "2026-08-20 06:37:11",
+    "waktu_selesai": "2026-08-22 15:08:11"
+  },
+  {
+    "ticket_id": "TKT-0035",
+    "order_id": "ORD-0105",
+    "kategori_keluhan": "Keterlambatan Pengiriman",
+    "status_tiket": "selesai",
+    "waktu_dibuat": "2026-08-20 00:04:00",
+    "waktu_respons": "2026-08-20 06:43:00",
+    "waktu_selesai": "2026-08-23 13:46:00"
+  },
+  {
+    "ticket_id": "TKT-0036",
+    "order_id": "ORD-0109",
+    "kategori_keluhan": "Pengembalian Dana",
+    "status_tiket": "selesai",
+    "waktu_dibuat": "2026-08-23 18:42:05",
+    "waktu_respons": "2026-08-23 23:45:05",
+    "waktu_selesai": "2026-08-28 08:56:05"
+  },
+  {
+    "ticket_id": "TKT-0037",
+    "order_id": "ORD-0116",
+    "kategori_keluhan": "Barang Tidak Sesuai",
+    "status_tiket": "selesai",
+    "waktu_dibuat": "2026-08-26 17:20:00",
+    "waktu_respons": "2026-08-26 21:10:00",
+    "waktu_selesai": "2026-08-29 11:59:00"
+  },
+  {
+    "ticket_id": "TKT-0038",
+    "order_id": "ORD-0118",
+    "kategori_keluhan": "Pengembalian Dana",
+    "status_tiket": "selesai",
+    "waktu_dibuat": "2026-08-29 16:32:05",
+    "waktu_respons": "2026-08-29 18:56:05",
+    "waktu_selesai": "2026-08-30 11:26:05"
+  },
+  {
+    "ticket_id": "TKT-0039",
+    "order_id": "ORD-0124",
+    "kategori_keluhan": "Pengembalian Dana",
+    "status_tiket": "selesai",
+    "waktu_dibuat": "2026-08-31 09:04:15",
+    "waktu_respons": "2026-08-31 09:43:15",
+    "waktu_selesai": "2026-09-02 10:36:15"
+  },
+  {
+    "ticket_id": "TKT-0040",
+    "order_id": "ORD-0127",
+    "kategori_keluhan": "Keterlambatan Pengiriman",
+    "status_tiket": "selesai",
+    "waktu_dibuat": "2026-09-02 16:12:00",
+    "waktu_respons": "2026-09-02 18:05:00",
+    "waktu_selesai": "2026-09-04 01:43:00"
+  },
+  {
+    "ticket_id": "TKT-0041",
+    "order_id": "ORD-0138",
+    "kategori_keluhan": "Keterlambatan Pengiriman",
+    "status_tiket": "selesai",
+    "waktu_dibuat": "2026-09-14 00:06:00",
+    "waktu_respons": "2026-09-14 04:04:00",
+    "waktu_selesai": "2026-09-15 15:40:00"
+  },
+  {
+    "ticket_id": "TKT-0042",
+    "order_id": "ORD-0140",
+    "kategori_keluhan": "Keterlambatan Pengiriman",
+    "status_tiket": "selesai",
+    "waktu_dibuat": "2026-09-16 08:46:00",
+    "waktu_respons": "2026-09-16 22:45:00",
+    "waktu_selesai": "2026-09-17 12:02:00"
+  },
+  {
+    "ticket_id": "TKT-0043",
+    "order_id": "ORD-0142",
+    "kategori_keluhan": "Keterlambatan Pengiriman",
+    "status_tiket": "selesai",
+    "waktu_dibuat": "2026-09-19 16:03:00",
+    "waktu_respons": "2026-09-19 18:03:00",
+    "waktu_selesai": "2026-09-20 18:38:00"
+  },
+  {
+    "ticket_id": "TKT-0044",
+    "order_id": "ORD-0149",
+    "kategori_keluhan": "Pertanyaan Layanan",
+    "status_tiket": "selesai",
+    "waktu_dibuat": "2026-09-20 12:28:16",
+    "waktu_respons": "2026-09-20 23:15:16",
+    "waktu_selesai": "2026-09-23 03:49:16"
+  },
+  {
+    "ticket_id": "TKT-0045",
+    "order_id": "ORD-0150",
+    "kategori_keluhan": "Keterlambatan Pengiriman",
+    "status_tiket": "selesai",
+    "waktu_dibuat": "2026-09-21 12:33:00",
+    "waktu_respons": "2026-09-21 16:50:00",
+    "waktu_selesai": "2026-09-24 09:29:00"
+  },
+  {
+    "ticket_id": "TKT-0046",
+    "order_id": "ORD-0157",
+    "kategori_keluhan": "Pengembalian Dana",
+    "status_tiket": "selesai",
+    "waktu_dibuat": "2026-09-27 10:30:39",
+    "waktu_respons": "2026-09-27 12:19:39",
+    "waktu_selesai": "2026-10-01 23:53:39"
+  },
+  {
+    "ticket_id": "TKT-0047",
+    "order_id": "ORD-0160",
+    "kategori_keluhan": "Pertanyaan Layanan",
+    "status_tiket": "selesai",
+    "waktu_dibuat": "2026-09-27 11:15:34",
+    "waktu_respons": "2026-09-27 16:43:34",
+    "waktu_selesai": "2026-10-03 11:16:34"
+  },
+  {
+    "ticket_id": "TKT-0048",
+    "order_id": "ORD-0158",
+    "kategori_keluhan": "Barang Tidak Sesuai",
+    "status_tiket": "selesai",
+    "waktu_dibuat": "2026-09-27 18:28:33",
+    "waktu_respons": "2026-09-28 13:33:33",
+    "waktu_selesai": "2026-09-27 16:28:33"
+  },
+  {
+    "ticket_id": "TKT-0049",
+    "order_id": "ORD-0163",
+    "kategori_keluhan": "Keterlambatan Pengiriman",
+    "status_tiket": "selesai",
+    "waktu_dibuat": "2026-09-30 19:30:00",
+    "waktu_respons": "2026-10-01 00:33:00",
+    "waktu_selesai": "2026-10-01 13:49:00"
+  },
+  {
+    "ticket_id": "TKT-0050",
+    "order_id": "ORD-0164",
+    "kategori_keluhan": "Keterlambatan Pengiriman",
+    "status_tiket": "selesai",
+    "waktu_dibuat": "2026-10-01 11:50:00",
+    "waktu_respons": "2026-10-01 18:00:00",
+    "waktu_selesai": "2026-10-03 01:42:00"
+  },
+  {
+    "ticket_id": "TKT-0051",
+    "order_id": "ORD-0174",
+    "kategori_keluhan": "Barang Rusak",
+    "status_tiket": "selesai",
+    "waktu_dibuat": "2026-10-04 21:44:55",
+    "waktu_respons": "2026-10-04 23:25:55",
+    "waktu_selesai": "2026-10-05 20:59:55"
+  },
+  {
+    "ticket_id": "TKT-0052",
+    "order_id": "ORD-0172",
+    "kategori_keluhan": "Pertanyaan Layanan",
+    "status_tiket": "selesai",
+    "waktu_dibuat": "2026-10-05 09:30:41",
+    "waktu_respons": "2026-10-05 14:59:41",
+    "waktu_selesai": "2026-10-06 23:12:41"
+  },
+  {
+    "ticket_id": "TKT-0053",
+    "order_id": "ORD-0176",
+    "kategori_keluhan": "Barang Tidak Sesuai",
+    "status_tiket": "selesai",
+    "waktu_dibuat": "2026-10-05 11:50:04",
+    "waktu_respons": "2026-10-05 18:44:04",
+    "waktu_selesai": "2026-10-08 02:00:04"
+  },
+  {
+    "ticket_id": "TKT-0054",
+    "order_id": "ORD-0180",
+    "kategori_keluhan": "Pengembalian Dana",
+    "status_tiket": "selesai",
+    "waktu_dibuat": "2026-10-09 06:14:05",
+    "waktu_respons": "2026-10-09 07:02:05",
+    "waktu_selesai": "2026-10-12 02:39:05"
+  },
+  {
+    "ticket_id": "TKT-0055",
+    "order_id": "ORD-0183",
+    "kategori_keluhan": "Pengembalian Dana",
+    "status_tiket": "selesai",
+    "waktu_dibuat": "2026-10-11 12:56:02",
+    "waktu_respons": "2026-10-11 16:02:02",
+    "waktu_selesai": "2026-10-13 20:09:02"
+  },
+  {
+    "ticket_id": "TKT-0056",
+    "order_id": "ORD-0184",
+    "kategori_keluhan": "Barang Tidak Sesuai",
+    "status_tiket": "selesai",
+    "waktu_dibuat": "2026-10-13 14:14:57",
+    "waktu_respons": "2026-10-13 21:36:57",
+    "waktu_selesai": "2026-10-16 09:19:57"
+  },
+  {
+    "ticket_id": "TKT-0057",
+    "order_id": "ORD-0193",
+    "kategori_keluhan": "Keterlambatan Pengiriman",
+    "status_tiket": "selesai",
+    "waktu_dibuat": "2026-10-15 02:32:00",
+    "waktu_respons": "2026-10-15 09:46:00",
+    "waktu_selesai": "2026-10-16 08:41:00"
+  },
+  {
+    "ticket_id": "TKT-0058",
+    "order_id": "ORD-0192",
+    "kategori_keluhan": "Keterlambatan Pengiriman",
+    "status_tiket": "selesai",
+    "waktu_dibuat": "2026-10-15 22:20:00",
+    "waktu_respons": "2026-10-16 05:35:00",
+    "waktu_selesai": "2026-10-17 19:20:00"
+  },
+  {
+    "ticket_id": "TKT-0059",
+    "order_id": "ORD-0187",
+    "kategori_keluhan": "Barang Rusak",
+    "status_tiket": "selesai",
+    "waktu_dibuat": "2026-10-16 12:58:00",
+    "waktu_respons": "2026-10-16 16:22:00",
+    "waktu_selesai": "2026-10-17 22:21:00"
+  },
+  {
+    "ticket_id": "TKT-0060",
+    "order_id": "ORD-0200",
+    "kategori_keluhan": "Barang Tidak Sesuai",
+    "status_tiket": "selesai",
+    "waktu_dibuat": "2026-10-17 01:36:50",
+    "waktu_respons": "2026-10-17 08:32:50",
+    "waktu_selesai": "2026-10-18 13:29:50"
+  },
+  {
+    "ticket_id": "TKT-0061",
+    "order_id": "ORD-0187",
+    "kategori_keluhan": "Pengembalian Dana",
+    "status_tiket": "selesai",
+    "waktu_dibuat": "2026-10-17 10:18:00",
+    "waktu_respons": "2026-10-17 19:04:00",
+    "waktu_selesai": "2026-10-18 19:26:00"
+  },
+  {
+    "ticket_id": "TKT-0062",
+    "order_id": "ORD-0208",
+    "kategori_keluhan": "Barang Tidak Sesuai",
+    "status_tiket": "selesai",
+    "waktu_dibuat": "2026-10-24 15:04:25",
+    "waktu_respons": "2026-10-24 18:57:25",
+    "waktu_selesai": "2026-10-26 06:59:25"
+  },
+  {
+    "ticket_id": "TKT-0063",
+    "order_id": "ORD-0210",
+    "kategori_keluhan": "Pengembalian Dana",
+    "status_tiket": "selesai",
+    "waktu_dibuat": "2026-10-25 00:26:27",
+    "waktu_respons": "2026-10-25 02:43:27",
+    "waktu_selesai": "2026-10-26 19:09:27"
+  },
+  {
+    "ticket_id": "TKT-0064",
+    "order_id": "ORD-0216",
+    "kategori_keluhan": "Keterlambatan Pengiriman",
+    "status_tiket": "selesai",
+    "waktu_dibuat": "2026-10-31 03:42:00",
+    "waktu_respons": "2026-10-31 09:28:00",
+    "waktu_selesai": "2026-11-01 02:33:00"
+  },
+  {
+    "ticket_id": "TKT-0065",
+    "order_id": "ORD-0214",
+    "kategori_keluhan": "Barang Rusak",
+    "status_tiket": "selesai",
+    "waktu_dibuat": "2026-10-31 22:16:00",
+    "waktu_respons": "2026-10-31 23:40:00",
+    "waktu_selesai": "2026-11-01 20:27:00"
+  },
+  {
+    "ticket_id": "TKT-0066",
+    "order_id": "ORD-0221",
+    "kategori_keluhan": "Barang Rusak",
+    "status_tiket": "selesai",
+    "waktu_dibuat": "2026-11-02 07:12:34",
+    "waktu_respons": "2026-11-02 14:32:34",
+    "waktu_selesai": "2026-11-03 17:30:34"
+  },
+  {
+    "ticket_id": "TKT-0067",
+    "order_id": "ORD-0218",
+    "kategori_keluhan": "Keterlambatan Pengiriman",
+    "status_tiket": "selesai",
+    "waktu_dibuat": "2026-11-02 17:06:00",
+    "waktu_respons": "2026-11-03 05:16:00",
+    "waktu_selesai": "2026-11-03 09:33:00"
+  },
+  {
+    "ticket_id": "TKT-0068",
+    "order_id": "ORD-0220",
+    "kategori_keluhan": "Barang Tidak Sesuai",
+    "status_tiket": "selesai",
+    "waktu_dibuat": "2026-11-02 20:31:17",
+    "waktu_respons": "2026-11-03 03:14:17",
+    "waktu_selesai": "2026-11-05 10:02:17"
+  },
+  {
+    "ticket_id": "TKT-0069",
+    "order_id": "ORD-0229",
+    "kategori_keluhan": "Barang Tidak Sesuai",
+    "status_tiket": "selesai",
+    "waktu_dibuat": "2026-11-06 23:29:38",
+    "waktu_respons": "2026-11-07 01:53:38",
+    "waktu_selesai": "2026-11-08 10:43:38"
+  },
+  {
+    "ticket_id": "TKT-0070",
+    "order_id": "ORD-0224",
+    "kategori_keluhan": "Barang Tidak Sesuai",
+    "status_tiket": "selesai",
+    "waktu_dibuat": "2026-11-07 19:24:00",
+    "waktu_respons": "2026-11-08 02:13:00",
+    "waktu_selesai": "2026-11-10 18:57:00"
+  },
+  {
+    "ticket_id": "TKT-0071",
+    "order_id": "ORD-0229",
+    "kategori_keluhan": "Barang Rusak",
+    "status_tiket": "selesai",
+    "waktu_dibuat": "2026-11-08 13:29:38",
+    "waktu_respons": "2026-11-08 15:54:38",
+    "waktu_selesai": "2026-11-12 07:51:38"
+  },
+  {
+    "ticket_id": "TKT-0072",
+    "order_id": "ORD-0236",
+    "kategori_keluhan": "Keterlambatan Pengiriman",
+    "status_tiket": "selesai",
+    "waktu_dibuat": "2026-11-11 09:39:00",
+    "waktu_respons": "2026-11-11 11:09:00",
+    "waktu_selesai": "2026-11-12 17:04:00"
+  },
+  {
+    "ticket_id": "TKT-0073",
+    "order_id": "ORD-0239",
+    "kategori_keluhan": "Barang Tidak Sesuai",
+    "status_tiket": "selesai",
+    "waktu_dibuat": "2026-11-14 09:18:14",
+    "waktu_respons": "2026-11-14 16:53:14",
+    "waktu_selesai": "2026-11-16 16:00:14"
+  },
+  {
+    "ticket_id": "TKT-0074",
+    "order_id": "ORD-0238",
+    "kategori_keluhan": "  barang rusak ",
+    "status_tiket": "selesai",
+    "waktu_dibuat": "2026-11-15 01:40:23",
+    "waktu_respons": "2026-11-15 16:34:23",
+    "waktu_selesai": "2026-11-18 10:08:23"
+  },
+  {
+    "ticket_id": "TKT-0075",
+    "order_id": "ORD-0241",
+    "kategori_keluhan": "Pengembalian Dana",
+    "status_tiket": "selesai",
+    "waktu_dibuat": "2026-11-17 10:34:28",
+    "waktu_respons": "2026-11-17 12:27:28",
+    "waktu_selesai": "2026-11-18 20:49:28"
+  },
+  {
+    "ticket_id": "TKT-0076",
+    "order_id": "ORD-0242",
+    "kategori_keluhan": "Barang Tidak Sesuai",
+    "status_tiket": "diproses",
+    "waktu_dibuat": "2026-11-19 19:47:07",
+    "waktu_respons": "2026-11-20 02:00:07",
+    "waktu_selesai": null
+  },
+  {
+    "ticket_id": "TKT-0077",
+    "order_id": "ORD-0247",
+    "kategori_keluhan": "Pertanyaan Layanan",
+    "status_tiket": "selesai",
+    "waktu_dibuat": "2026-11-25 18:05:30",
+    "waktu_respons": "2026-11-26 01:26:30",
+    "waktu_selesai": "2026-11-27 11:25:30"
+  },
+  {
+    "ticket_id": "TKT-0078",
+    "order_id": "ORD-0268",
+    "kategori_keluhan": "Pertanyaan Layanan",
+    "status_tiket": "diproses",
+    "waktu_dibuat": "2026-11-27 07:11:00",
+    "waktu_respons": "2026-11-29 04:28:00",
+    "waktu_selesai": null
+  },
+  {
+    "ticket_id": "TKT-0079",
+    "order_id": "ORD-0269",
+    "kategori_keluhan": "Pertanyaan Layanan",
+    "status_tiket": "selesai",
+    "waktu_dibuat": "2026-11-28 13:03:14",
+    "waktu_respons": "2026-11-28 23:40:14",
+    "waktu_selesai": "2026-11-30 16:29:14"
+  },
+  {
+    "ticket_id": "TKT-0080",
+    "order_id": "ORD-0273",
+    "kategori_keluhan": "Pertanyaan Layanan",
+    "status_tiket": "diproses",
+    "waktu_dibuat": "2026-11-29 15:52:03",
+    "waktu_respons": "2026-11-29 20:42:03",
+    "waktu_selesai": null
+  },
+  {
+    "ticket_id": "TKT-0080",
+    "order_id": "ORD-0273",
+    "kategori_keluhan": "Pertanyaan Layanan",
+    "status_tiket": "diproses",
+    "waktu_dibuat": "2026-11-29 15:52:03",
+    "waktu_respons": "2026-11-29 20:42:03",
+    "waktu_selesai": null
+  }
+]

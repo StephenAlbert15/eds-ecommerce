@@ -1,0 +1,16 @@
+# rahasia
+.env
+
+# lingkungan Python
+.venv/
+__pycache__/
+*.pyc
+
+# hasil jalan sistem (dibuat ulang saat dijalankan)
+logs/
+data/incoming/
+data/processed/
+data/failed/
+
+# arsip zip kiriman tahap
+*.zip

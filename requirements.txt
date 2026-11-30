@@ -1,0 +1,8 @@
+﻿pandas==2.2.3
+numpy==2.1.3
+sqlalchemy
+psycopg2-binary
+pdfplumber
+nltk
+python-dotenv
+reportlab
